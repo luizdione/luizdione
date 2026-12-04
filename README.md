@@ -55,16 +55,6 @@ Personal projects, developed without institutional affiliation.
 **Structure:** AutoDock Vina, OpenMM, GROMACS, Boltz, HADDOCK3
 **Infrastructure and AI:** Docker, PyTorch, Ollama
 
-## Selected publications
-
-- [The KANON-Index: Crediting Authorship Structure and Methodological Sophistication in Research Assessment](https://doi.org/10.2139/ssrn.6896838). Preprint, 2026.
-- [Functional studies of TcRjl, a novel GTPase of *Trypanosoma cruzi*, reveals phenotypes related with MAPK activation during parasite differentiation and after heterologous expression in *Drosophila* model system](https://doi.org/10.1016/j.bbrc.2015.09.110). *Biochemical and Biophysical Research Communications*, 2015.
-- [Novel role for the double-stranded RNA-activated protein kinase PKR: Modulation of macrophage infection by the protozoan parasite *Leishmania*](https://doi.org/10.1096/fj.09-140053). *FASEB Journal*, 2010.
-- [Intranasal delivery of naked DNA encoding the LACK antigen leads to protective immunity against visceral leishmaniasis in mice](https://doi.org/10.1016/j.vaccine.2006.11.060). *Vaccine*, 2007.
-- [TcRho1, a farnesylated Rho family homologue from *Trypanosoma cruzi*: cloning, trans-splicing, and prenylation studies](https://doi.org/10.1074/jbc.M102920200). *Journal of Biological Chemistry*, 2001.
-
-Full list on [ORCID](https://orcid.org/0000-0003-2445-9943).
-
 ## Collaboration
 
 I welcome collaborations in molecular parasitology, diagnostics, omics analysis and research software. The best way to reach me is by [email](mailto:luiz.melo@ifrj.edu.br).
